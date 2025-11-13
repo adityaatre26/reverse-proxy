@@ -6,6 +6,12 @@ import (
 	"net/http"
 )
 
+var arraray = []string{
+	"http://localhost:9001",
+	"http://localhost:9002",
+	"http://localhost:9003",
+}
+
 func main(){
 	mux := http.NewServeMux()
 	mux.HandleFunc("/",handleHome)
